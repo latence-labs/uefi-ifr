@@ -9,6 +9,15 @@ Pure-Rust UEFI IFR bytecode parser, HII string package (SIBT) decoder, and EFI/T
 - Decode HII `STRINGS` packages and SIBT blocks (UCS-2, font-tagged, bulk, `DUPLICATE`, `SKIP1`/`SKIP2`, `EXT1`/`EXT2`/`EXT4`) and resolve prompt/help labels for parsed questions.
 - Decompress EFI Standard and Tiano compressed firmware sections with bounds and allocation limits.
 
+## Installation
+
+This crate is not yet published on crates.io. Add it directly from Git:
+
+```toml
+[dependencies]
+uefi-ifr = { git = "https://github.com/latence-labs/uefi-ifr", tag = "v0.1.0" }
+```
+
 ## Example
 
 ```rust
