@@ -6,6 +6,7 @@ rust-version = "1.75"
 description = "Pure-Rust UEFI IFR bytecode parser, HII string package decoder, and EFI/Tiano firmware decompressor"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/latence-labs/uefi-ifr"
+homepage = "https://latence.app"
 readme = "README.md"
 keywords = ["uefi", "ifr", "hii", "bios", "firmware"]
 categories = ["parsing", "compression", "hardware-support"]
